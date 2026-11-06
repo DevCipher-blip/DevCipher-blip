@@ -1,4 +1,4 @@
-# Hi, I'm Safi Abbott 👋
+# Hi, I'm Tazeen Shirazi 👋
 
 ## Selected projects
 
@@ -60,7 +60,7 @@ I design, build, and deploy AI/ML systems across fintech, SaaS, and healthcare �
 ---
 
 ### 📫 Reach me
-📧 work.safiabbott01@gmail.com
+📧 tazeenfatima506@gmail.com
 ---
 
 *Currently focused on production-grade LLM and Generative AI systems.*
